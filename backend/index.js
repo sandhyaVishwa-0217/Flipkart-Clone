@@ -13,7 +13,7 @@ app.use(cookieParser());
 
 app.use(
   cors({
-    origin: "http://localhost:5173",
+    origin: "https://flipkart-clone-azure-eight.vercel.app",
     credentials: true,
   }),
 );
