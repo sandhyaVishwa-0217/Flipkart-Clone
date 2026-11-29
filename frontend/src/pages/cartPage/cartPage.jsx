@@ -4,7 +4,7 @@ import AddressSection from "../../components/AddressSection/AddressSection";
 import Card from "../../components/card/Card";
 import PriceDetails from "../../components/priceDetail/PriceDetails";
 import api from "../../api/axios";
-import styles from "./Cart.module.css";
+import styles from "./cart.module.css";
 
 const CartPage = () => {
   const navigate = useNavigate();
