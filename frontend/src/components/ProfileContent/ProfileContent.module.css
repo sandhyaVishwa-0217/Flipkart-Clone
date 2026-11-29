@@ -1,0 +1,377 @@
+.profileContent {
+  width: 100%;
+  background: #fff;
+  padding: 28px 32px;
+  box-sizing: border-box;
+}
+
+.section {
+  margin-bottom: 32px;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 22px;
+}
+
+.sectionHeader h3 {
+  font-size: 17px;
+  font-weight: 600;
+  color: #212121;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.editButton {
+  border: none;
+  background: transparent;
+  color: #2874f0;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.editButton:hover {
+  color: #1558c0;
+}
+
+.nameFields {
+  display: flex;
+  gap: 18px;
+  max-width: 650px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 18px;
+  min-width: 0;
+}
+
+.field label {
+  color: #878787;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.fieldValue {
+  width: 100%;
+  max-width: 300px;
+  min-height: 42px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  padding: 10px 12px;
+  background: #fafafa;
+  border: 1px solid #f0f0f0;
+  color: #212121;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+  line-height: 1.4;
+}
+
+.field input {
+  width: 100%;
+  max-width: 300px;
+  height: 42px;
+  padding: 10px 12px;
+  box-sizing: border-box;
+  border: 1px solid #c2c2c2;
+  outline: none;
+  font-size: 14px;
+  color: #212121;
+}
+
+.field input:focus {
+  border-color: #2874f0;
+}
+
+.genderOptions {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin: 10px 0 10px;
+}
+
+.genderOption {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 14px;
+  color: #212121;
+  cursor: pointer;
+}
+
+.genderOption input {
+  width: 17px;
+  height: 17px;
+  margin: 0;
+  accent-color: #2874f0;
+  cursor: pointer;
+}
+
+.actionButtons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 5px;
+}
+
+.saveButton {
+  background: #2874f0;
+  color: #fff;
+  border: none;
+  padding: 13px 35px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.saveButton:hover {
+  background: #1558c0;
+}
+
+.cancelButton {
+  background: transparent;
+  color: #2874f0;
+  border: none;
+  padding: 13px 10px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.saveButton:disabled,
+.cancelButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.errorMessage {
+  color: #d32f2f;
+  font-size: 12px;
+  margin: 3px 0 0;
+  line-height: 1.4;
+}
+
+.successMessage {
+  color: #218838;
+  font-size: 13px;
+  margin: 0 0 20px;
+}
+
+.faqSection {
+  border-top: 1px solid #eee;
+  padding-top: 25px;
+  margin-top: 35px;
+}
+
+.faqSection h3 {
+  font-size: 17px;
+  margin-bottom: 25px;
+  color: #212121;
+  line-height: 1.4;
+}
+
+.faqItem {
+  margin-bottom: 22px;
+}
+
+.faqItem h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #212121;
+  margin-bottom: 9px;
+  line-height: 1.4;
+}
+
+.faqItem p {
+  color: #878787;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .profileContent {
+    padding: 22px 18px;
+  }
+
+  .section {
+    margin-bottom: 26px;
+  }
+
+  .sectionHeader {
+    gap: 14px;
+    margin-bottom: 16px;
+  }
+
+  .sectionHeader h3 {
+    font-size: 16px;
+  }
+
+  .editButton {
+    font-size: 13px;
+  }
+
+  .field label {
+    font-size: 12.5px;
+  }
+
+  .fieldValue,
+  .field input {
+    font-size: 13.5px;
+  }
+
+  .genderOption {
+    font-size: 13.5px;
+  }
+
+  .saveButton,
+  .cancelButton {
+    font-size: 12.5px;
+    padding: 12px 28px;
+  }
+
+  .cancelButton {
+    padding: 12px 8px;
+  }
+
+  .errorMessage {
+    font-size: 11.5px;
+  }
+
+  .successMessage {
+    font-size: 12.5px;
+  }
+
+  .faqSection h3 {
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+
+  .faqItem h4 {
+    font-size: 13.5px;
+  }
+
+  .faqItem p {
+    font-size: 12.5px;
+  }
+}
+
+@media (max-width: 600px) {
+  .profileContent {
+    padding: 20px 15px;
+  }
+
+  .nameFields {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .fieldValue,
+  .field input {
+    max-width: 100%;
+  }
+
+  .sectionHeader h3 {
+    font-size: 15px;
+  }
+
+  .genderOptions {
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  .field label {
+    font-size: 12px;
+  }
+
+  .fieldValue,
+  .field input {
+    font-size: 13px;
+  }
+
+  .genderOption {
+    font-size: 13px;
+  }
+
+  .saveButton,
+  .cancelButton {
+    font-size: 12px;
+  }
+
+  .faqSection h3 {
+    font-size: 15px;
+  }
+
+  .faqItem h4 {
+    font-size: 13px;
+  }
+
+  .faqItem p {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 400px) {
+  .profileContent {
+    padding: 16px 12px;
+  }
+
+  .sectionHeader h3 {
+    font-size: 14px;
+  }
+
+  .editButton {
+    font-size: 12px;
+  }
+
+  .field label {
+    font-size: 11.5px;
+  }
+
+  .fieldValue,
+  .field input {
+    font-size: 12.5px;
+    min-height: 40px;
+    height: 40px;
+  }
+
+  .genderOption {
+    font-size: 12.5px;
+  }
+
+  .saveButton,
+  .cancelButton {
+    font-size: 11.5px;
+    padding: 11px 22px;
+  }
+
+  .cancelButton {
+    padding: 11px 6px;
+  }
+
+  .errorMessage {
+    font-size: 11px;
+  }
+
+  .successMessage {
+    font-size: 12px;
+  }
+
+  .faqSection h3 {
+    font-size: 14px;
+  }
+
+  .faqItem h4 {
+    font-size: 12.5px;
+  }
+
+  .faqItem p {
+    font-size: 11.5px;
+  }
+}

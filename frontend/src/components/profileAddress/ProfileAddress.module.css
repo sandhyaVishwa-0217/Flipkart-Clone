@@ -1,0 +1,523 @@
+.addressPage {
+  width: 100%;
+  min-height: 600px;
+  padding: 24px 28px;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+.pageTitle {
+  margin: 0 0 20px;
+  color: #212121;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.addAddressBox {
+  width: 100%;
+  border: 1px solid #e0e0e0;
+  border-radius: 3px;
+  box-sizing: border-box;
+}
+
+.addAddressButton {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  min-height: 60px;
+  padding: 16px 20px;
+  border: none;
+  background: #fff;
+  color: #2874f0;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.addAddressButton:hover {
+  background: #fafcff;
+}
+
+.addressForm {
+  padding: 20px;
+  background: #f5faff;
+}
+
+.formTitle {
+  margin: 0 0 16px;
+  color: #2874f0;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.locationButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 360px;
+  min-height: 42px;
+  margin-bottom: 16px;
+  border: none;
+  border-radius: 3px;
+  background: #2874f0;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  max-width: 745px;
+}
+
+.formGrid input,
+.formGrid select,
+.formGrid textarea {
+  width: 100%;
+  min-width: 0;
+  min-height: 42px;
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  outline: none;
+  background: #fff;
+  color: #212121;
+  font-family: inherit;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.formGrid input:focus,
+.formGrid select:focus,
+.formGrid textarea:focus {
+  border-color: #2874f0;
+}
+
+.formGrid textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.formGrid input::placeholder,
+.formGrid textarea::placeholder {
+  color: #878787;
+}
+
+.fullWidth {
+  grid-column: 1 / -1;
+}
+
+.addressType {
+  margin-top: 18px;
+  color: #212121;
+}
+
+.addressType p {
+  margin: 0 0 10px;
+  color: #878787;
+  font-size: 13px;
+}
+
+.addressType label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-right: 24px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.addressType input {
+  width: 16px;
+  height: 16px;
+  accent-color: #2874f0;
+}
+
+.formActions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 22px;
+}
+
+.saveButton {
+  width: 100%;
+  max-width: 260px;
+  min-height: 44px;
+  border: none;
+  border-radius: 3px;
+  background: #2874f0;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.saveButton:hover,
+.locationButton:hover {
+  background: #1765df;
+}
+
+.saveButton:disabled,
+.cancelButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.cancelButton {
+  min-height: 40px;
+  padding: 0 16px;
+  border: none;
+  background: transparent;
+  color: #2874f0;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.addressList {
+  margin-top: 28px;
+}
+
+.listTitle {
+  margin: 0 0 14px;
+  color: #878787;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.addressCard {
+  position: relative;
+  padding: 20px;
+  border: 1px solid #ddd;
+  box-sizing: border-box;
+}
+
+.addressCard + .addressCard {
+  border-top: none;
+}
+
+.selectedCard {
+  border: 1px solid #2874f0 !important;
+  background: #f8fbff;
+}
+
+.cardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.addressBadge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 2px;
+  background: #f1f1f1;
+  color: #878787;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.selectedBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #218838;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.userDetails {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 12px;
+  color: #212121;
+  font-size: 14px;
+}
+
+.addressText {
+  max-width: 700px;
+  margin: 0;
+  color: #212121;
+  font-size: 14px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.extraDetails {
+  margin: 6px 0 0;
+  color: #555;
+  font-size: 13px;
+}
+
+.selectButton,
+.selectedButton {
+  min-height: 38px;
+  margin-top: 16px;
+  padding: 0 18px;
+  border: 1px solid #2874f0;
+  border-radius: 3px;
+  background: #fff;
+  color: #2874f0;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.selectButton:hover {
+  background: #2874f0;
+  color: #fff;
+}
+
+.selectedButton {
+  border-color: #218838;
+  background: #218838;
+  color: #fff;
+  cursor: default;
+}
+
+.emptyAddress {
+  padding: 24px;
+  border: 1px solid #eee;
+  color: #878787;
+  font-size: 13px;
+  text-align: center;
+}
+
+.errorMessage {
+  margin: 0 0 15px;
+  color: #d32f2f;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.successMessage {
+  margin: 0 0 15px;
+  color: #218838;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+@media (max-width: 768px) {
+  .addressPage {
+    padding: 16px 14px;
+    min-height: auto;
+  }
+
+  .pageTitle {
+    font-size: 16px;
+    margin-bottom: 14px;
+  }
+
+  .addressForm {
+    padding: 16px 12px;
+  }
+
+  .formGrid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .fullWidth {
+    grid-column: auto;
+  }
+
+  .formActions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .saveButton {
+    max-width: 100%;
+  }
+
+  .addressCard {
+    padding: 16px 14px;
+  }
+
+  .userDetails {
+    flex-direction: column;
+    gap: 4px;
+    font-size: 13px;
+  }
+
+  .addressText {
+    font-size: 13px;
+  }
+
+  .cardTop {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .addAddressButton {
+    font-size: 13px;
+    gap: 12px;
+    padding: 14px 16px;
+    min-height: 54px;
+  }
+
+  .formTitle {
+    font-size: 13px;
+  }
+
+  .locationButton {
+    font-size: 12.5px;
+  }
+
+  .formGrid input,
+  .formGrid select,
+  .formGrid textarea {
+    font-size: 13.5px;
+  }
+
+  .addressType p {
+    font-size: 12.5px;
+  }
+
+  .addressType label {
+    font-size: 13.5px;
+  }
+
+  .saveButton {
+    font-size: 13.5px;
+  }
+
+  .cancelButton {
+    font-size: 13.5px;
+  }
+
+  .listTitle {
+    font-size: 12.5px;
+  }
+
+  .addressBadge {
+    font-size: 10.5px;
+  }
+
+  .selectedBadge {
+    font-size: 10.5px;
+  }
+
+  .extraDetails {
+    font-size: 12.5px;
+  }
+
+  .selectButton,
+  .selectedButton {
+    font-size: 11.5px;
+  }
+
+  .emptyAddress {
+    font-size: 12.5px;
+    padding: 20px;
+  }
+
+  .errorMessage {
+    font-size: 12.5px;
+  }
+
+  .successMessage {
+    font-size: 12.5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .addressPage {
+    padding: 14px 12px;
+  }
+
+  .pageTitle {
+    font-size: 15px;
+  }
+
+  .addressForm {
+    padding: 14px 10px;
+  }
+
+  .addAddressButton {
+    font-size: 12.5px;
+    padding: 12px 14px;
+    min-height: 50px;
+  }
+
+  .formTitle {
+    font-size: 12.5px;
+  }
+
+  .locationButton {
+    font-size: 12px;
+    min-height: 40px;
+  }
+
+  .formGrid input,
+  .formGrid select,
+  .formGrid textarea {
+    font-size: 13px;
+  }
+
+  .addressType p {
+    font-size: 12px;
+  }
+
+  .addressType label {
+    font-size: 13px;
+    margin-right: 16px;
+  }
+
+  .saveButton,
+  .cancelButton {
+    font-size: 13px;
+  }
+
+  .listTitle {
+    font-size: 12px;
+  }
+
+  .userDetails {
+    font-size: 12.5px;
+  }
+
+  .addressText {
+    font-size: 12.5px;
+  }
+
+  .extraDetails {
+    font-size: 12px;
+  }
+
+  .addressBadge,
+  .selectedBadge {
+    font-size: 10px;
+  }
+
+  .selectButton,
+  .selectedButton {
+    font-size: 11px;
+    padding: 0 14px;
+  }
+
+  .emptyAddress {
+    font-size: 12px;
+    padding: 18px;
+  }
+
+  .errorMessage,
+  .successMessage {
+    font-size: 12px;
+  }
+}

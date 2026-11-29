@@ -1,0 +1,248 @@
+.addressBox {
+  background: #fff;
+  padding: 20px;
+  margin-bottom: 15px;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.addressHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.addressHeader h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #212121;
+}
+
+.addressHeader button,
+.addAnotherAddress {
+  padding: 10px 16px;
+  border: none;
+  background: #2874f0;
+  color: white;
+  cursor: pointer;
+  border-radius: 3px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+  transition: background 0.2s;
+}
+
+.addressHeader button:hover,
+.addAnotherAddress:hover {
+  background: #1a5dc8;
+}
+
+.selectedAddress {
+  padding: 15px;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+}
+
+.selectedTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.addressBadge {
+  background: #f1f3f6;
+  padding: 5px 10px;
+  border-radius: 3px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #555;
+  letter-spacing: 0.5px;
+}
+
+.selectedBadge {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #2874f0;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.userDetails {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #212121;
+}
+
+.selectedAddress p,
+.addressItem p {
+  margin: 5px 0;
+  color: #555;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.emptyAddress {
+  color: #555;
+  font-size: 14px;
+  margin: 0;
+}
+
+.addressOptions {
+  margin-top: 20px;
+}
+
+.addressOptions h4 {
+  margin: 0 0 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #212121;
+}
+
+.addressItem {
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  margin-bottom: 10px;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.activeAddress {
+  border: 1px solid #2874f0;
+  background: #f5f9ff;
+}
+
+.addressItem label {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.addressItem input {
+  margin-top: 4px;
+  accent-color: #2874f0;
+  flex-shrink: 0;
+}
+
+.addressItem strong {
+  font-size: 14px;
+  color: #212121;
+}
+
+.addAnotherAddress {
+  margin-top: 5px;
+}
+
+@media (max-width: 600px) {
+  .addressBox {
+    padding: 14px;
+    margin-bottom: 12px;
+  }
+
+  .addressHeader {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+
+  .addressHeader h3 {
+    font-size: 15px;
+  }
+
+  .addressHeader button,
+  .addAnotherAddress {
+    padding: 7px 12px;
+    font-size: 11px;
+  }
+
+  .selectedAddress {
+    padding: 12px;
+  }
+
+  .selectedTop {
+    gap: 6px;
+    margin-bottom: 10px;
+  }
+
+  .addressBadge,
+  .selectedBadge {
+    font-size: 10px;
+    padding: 4px 8px;
+  }
+
+  .userDetails {
+    gap: 10px;
+    font-size: 13px;
+    margin-bottom: 6px;
+  }
+
+  .selectedAddress p,
+  .addressItem p {
+    font-size: 12px;
+    margin: 4px 0;
+  }
+
+  .addressOptions {
+    margin-top: 16px;
+  }
+
+  .addressOptions h4 {
+    font-size: 13px;
+    margin-bottom: 10px;
+  }
+
+  .addressItem {
+    padding: 12px;
+  }
+
+  .addressItem label {
+    gap: 10px;
+  }
+
+  .addressItem strong {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 400px) {
+  .addressBox {
+    padding: 12px;
+  }
+
+  .addressHeader {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .addressHeader button,
+  .addAnotherAddress {
+    width: 100%;
+    text-align: center;
+    padding: 9px 12px;
+    font-size: 12px;
+  }
+
+  .selectedAddress p,
+  .addressItem p {
+    font-size: 12px;
+  }
+
+  .userDetails {
+    font-size: 12px;
+    gap: 8px;
+  }
+}

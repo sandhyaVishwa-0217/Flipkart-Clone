@@ -1,0 +1,282 @@
+.container {
+  width: 100%;
+  padding: 24px;
+  box-sizing: border-box;
+  background: #f1f3f6;
+  font-family: "Segoe UI", Roboto, system-ui, sans-serif;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.header h2 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 500;
+  color: #212121;
+}
+
+.header p {
+  margin: 4px 0 0;
+  color: #878787;
+  font-size: 15px;
+}
+
+.addBtn {
+  background: #2874f0;
+  border: none;
+  color: #fff;
+  padding: 10px 24px;
+  border-radius: 4px;
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+  box-shadow: 0 2px 4px rgba(40, 116, 240, 0.3);
+}
+
+.addBtn:hover {
+  background: #1a5fd9;
+}
+
+.searchContainer {
+  margin-bottom: 24px;
+}
+
+.search {
+  width: 100%;
+  max-width: 380px;
+  padding: 11px 16px;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  font-size: 14px;
+  background: #fff;
+  outline: none;
+  transition: border 0.2s;
+  box-sizing: border-box;
+}
+
+.search:focus {
+  border-color: #2874f0;
+  box-shadow: 0 0 0 2px rgba(40, 116, 240, 0.2);
+}
+
+.tableWrapper {
+  width: 100%;
+  overflow-x: auto;
+  background: #fff;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.table {
+  width: 100%;
+  min-width: 600px;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.table thead {
+  background: #fafafa;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.table th {
+  padding: 14px 18px;
+  text-align: left;
+  font-weight: 500;
+  color: #212121;
+  font-size: 13px;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+}
+
+.table td {
+  padding: 14px 18px;
+  border-bottom: 1px solid #f0f0f0;
+  color: #212121;
+}
+
+.table tbody tr:hover {
+  background: #f5faff;
+}
+
+.status {
+  display: inline-block;
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.approved {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.pending {
+  background: #fff3e0;
+  color: #e65100;
+}
+
+.rejected {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.actions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.view,
+.edit,
+.delete {
+  border: none;
+  padding: 5px 14px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.view {
+  background: #e3f2fd;
+  color: #0d47a1;
+}
+.view:hover {
+  background: #bbdefb;
+}
+
+.edit {
+  background: #e8f5e9;
+  color: #1b5e20;
+}
+.edit:hover {
+  background: #c8e6c9;
+}
+
+.delete {
+  background: #ffebee;
+  color: #b71c1c;
+}
+.delete:hover {
+  background: #ffcdd2;
+}
+
+.mobileContainer {
+  display: none;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 4px;
+  padding: 18px 20px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.cardHeader h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 500;
+  color: #212121;
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.info:last-of-type {
+  border-bottom: none;
+}
+
+.info span {
+  color: #878787;
+  font-size: 14px;
+}
+
+.info strong {
+  color: #212121;
+  font-weight: 500;
+}
+
+.cardButtons {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.cardButtons button {
+  flex: 1;
+  padding: 8px 12px;
+  font-size: 13px;
+  border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+  .tableWrapper {
+    display: none;
+  }
+  .mobileContainer {
+    display: flex;
+  }
+  .container {
+    padding: 16px;
+  }
+  .header h2 {
+    font-size: 22px;
+  }
+  .addBtn {
+    width: 100%;
+    text-align: center;
+  }
+  .search {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 12px;
+  }
+  .card {
+    padding: 14px 16px;
+  }
+  .cardHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+  .info {
+    flex-direction: column;
+    gap: 2px;
+  }
+  .info strong {
+    text-align: left;
+  }
+  .cardButtons {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,170 @@
+.bar {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    background: #fff;
+    border-bottom: 1px solid #e0e0e0;
+    position: sticky;
+    top: 0;
+    z-index: 20;
+  }
+
+  .barBtn {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 14px 0;
+    background: transparent;
+    border: none;
+    font-size: 14px;
+    font-weight: 600;
+    color: #212121;
+    cursor: pointer;
+    position: relative;
+  }
+
+  .barBtn:active {
+    background: #f5f5f5;
+  }
+
+  .barIcon {
+    font-size: 18px;
+  }
+
+  .divider {
+    width: 1px;
+    height: 24px;
+    background: #e0e0e0;
+  }
+
+  .badge {
+    position: absolute;
+    top: 8px;
+    right: calc(50% - 40px);
+    background: #fb641b;
+    color: white;
+    font-size: 10px;
+    font-weight: 700;
+    min-width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 3px;
+  }
+
+  .backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 100;
+    animation: fadeIn 0.2s ease;
+  }
+
+  .sheet {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #fff;
+    border-radius: 16px 16px 0 0;
+    max-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    z-index: 101;
+    animation: slideUp 0.25s ease;
+  }
+
+  .sheetHandle {
+    width: 40px;
+    height: 4px;
+    background: #d0d0d0;
+    border-radius: 2px;
+    margin: 8px auto 0;
+    flex-shrink: 0;
+  }
+
+  .sheetHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px;
+    border-bottom: 1px solid #f0f0f0;
+    flex-shrink: 0;
+  }
+
+  .sheetHeader h3 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+    color: #212121;
+  }
+
+  .closeBtn {
+    background: transparent;
+    border: none;
+    font-size: 22px;
+    color: #555;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    padding: 0;
+  }
+
+  .sheetBody {
+    overflow-y: auto;
+    padding-bottom: 16px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .sortList {
+    list-style: none;
+    margin: 0;
+    padding: 8px 0;
+  }
+
+  .sortList li {
+    padding: 14px 20px;
+    font-size: 14px;
+    color: #212121;
+    cursor: pointer;
+    border-bottom: 1px solid #f5f5f5;
+  }
+
+  .sortList li:active {
+    background: #f5f5f5;
+  }
+
+  .activeSort {
+    color: #2874f0;
+    font-weight: 600;
+    background: #f5f9ff;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}

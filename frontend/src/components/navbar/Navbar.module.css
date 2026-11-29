@@ -1,0 +1,713 @@
+.navbar {
+  width: 100%;
+  background: #fff;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 12px 20px;
+  position: relative;
+  z-index: 100;
+  box-sizing: border-box;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  min-height: 48px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #ffe500;
+  padding: 8px 14px;
+  border-radius: 12px;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.logo img:first-child {
+  width: 32px;
+}
+
+.logo img:last-child {
+  width: 55px;
+}
+
+.location {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 15px;
+  flex-wrap: wrap;
+  color: #212121;
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.location span {
+  color: #2874f0;
+  cursor: pointer;
+}
+
+.locationarrow {
+  margin-left: 5px;
+  font-size: 13px;
+}
+
+.locationButton {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 480px;
+  min-width: 0;
+  padding: 8px 10px;
+  border: none;
+  background: transparent;
+  color: #212121;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 15px;
+  transition: color 0.2s ease;
+}
+
+.locationButton:hover {
+  color: #2874f0;
+}
+
+.homeIcon {
+  font-size: 19px;
+  flex-shrink: 0;
+  color: #212121;
+}
+
+.locationButton strong {
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.savedLocationText {
+  color: #212121;
+  font-size: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 280px;
+}
+
+.locationButton .locationarrow {
+  font-size: 13px;
+  flex-shrink: 0;
+  margin-left: 3px;
+}
+
+.mobileMenuButton {
+  display: none;
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  color: #212121;
+  cursor: pointer;
+  padding: 4px;
+  margin-left: auto;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+.mobileMenuButton:hover {
+  background: #f5f5f5;
+}
+
+.bottom {
+  margin-top: 15px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.search {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 2px solid #2ea1ff;
+  border-radius: 12px;
+  padding: 0 15px;
+  height: 46px;
+  min-width: 0;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.searchButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  flex-shrink: 0;
+  color: #777;
+}
+
+.searchButton svg {
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.search input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  min-width: 0;
+  width: 100%;
+  background: transparent;
+  font-family: inherit;
+}
+
+.menu {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.account {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.accountButton,
+.loginButton,
+.cart,
+.more {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.accountButton,
+.loginButton,
+.cart {
+  border: none;
+  background: transparent;
+  color: #212121;
+  font-size: 14px;
+}
+
+.accountButton {
+  padding: 10px 14px;
+  border-radius: 6px;
+  transition: 0.2s ease;
+}
+
+.accountButton:hover {
+  background: #2874f0;
+  color: white;
+}
+
+.icons {
+  font-size: 18px;
+}
+
+.arrows {
+  font-size: 13px;
+  transition: transform 0.2s ease;
+}
+
+.rotate {
+  transform: rotate(180deg);
+}
+
+.dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  width: 240px;
+  background: white;
+  border-radius: 5px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.18);
+  z-index: 200;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-6px);
+  transition:
+    opacity 0.18s ease,
+    transform 0.18s ease,
+    visibility 0.18s;
+  pointer-events: none;
+}
+
+.dropdownOpen {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .account:hover .dropdown {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+
+  .account:hover .rotate {
+    transform: rotate(180deg);
+  }
+}
+
+@media (hover: none) {
+  .account:hover .dropdown {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-6px);
+  }
+
+  .dropdownOpen,
+  .account:hover .dropdownOpen {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+}
+
+.dropdownHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  border-bottom: 1px solid #eee;
+}
+
+.dropdownHeader > svg {
+  font-size: 28px;
+  color: #2874f0;
+  flex-shrink: 0;
+}
+
+.dropdownHeader div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.dropdownHeader strong {
+  font-size: 14px;
+  color: #212121;
+  overflow-wrap: anywhere;
+}
+
+.dropdownHeader span {
+  font-size: 12px;
+  color: #878787;
+  overflow-wrap: anywhere;
+}
+
+.dropdown > button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border: none;
+  background: white;
+  color: #212121;
+  font-size: 14px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.dropdown > button:hover {
+  background: #f1f3f6;
+  color: #2874f0;
+}
+
+.dropdown > button svg {
+  font-size: 15px;
+  flex-shrink: 0;
+}
+
+.dropdown > .logout {
+  border-top: 1px solid #eee;
+  color: #e53935;
+}
+
+.more {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  font-size: 14px;
+  white-space: nowrap;
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  color: #212121;
+  padding: 9px 12px;
+  font-family: inherit;
+}
+
+.more svg {
+  font-size: 15px;
+  flex-shrink: 0;
+}
+
+.more:hover {
+  color: #2874f0;
+}
+
+.becomeSeller {
+  color: #2874f0;
+  font-weight: 600;
+}
+
+.becomeSeller:hover {
+  color: #1765df;
+}
+
+.cart {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 14px;
+  white-space: nowrap;
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  color: #212121;
+  padding: 9px 12px;
+  font-family: inherit;
+}
+
+.cart svg {
+  font-size: 20px;
+}
+
+.cart:hover {
+  color: #2874f0;
+}
+
+.loginButton {
+  background: #2874f0;
+  color: white;
+  padding: 9px 18px;
+  border-radius: 4px;
+}
+
+.loginButton:hover {
+  background: #1765df;
+}
+
+.mobileBackdrop {
+  display: none;
+}
+
+.mobileDrawer {
+  display: none;
+}
+
+@media (max-width: 992px) {
+  .navbar {
+    padding: 14px 15px;
+  }
+
+  .top {
+    gap: 10px;
+  }
+
+  .locationButton {
+    max-width: 60%;
+  }
+
+  .savedLocationText {
+    max-width: 180px;
+  }
+
+  .bottom {
+    gap: 12px;
+  }
+
+  .search {
+    flex: 1;
+  }
+
+  .menu {
+    gap: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 10px;
+  }
+
+  .top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    position: relative;
+  }
+
+  .mobileMenuButton {
+    display: flex;
+    position: absolute;
+    top: 0;
+    right: 0;
+  }
+
+  .logo {
+    padding: 6px 10px;
+  }
+
+  .logo img:first-child {
+    width: 26px;
+  }
+
+  .logo img:last-child {
+    width: 45px;
+  }
+
+  .location {
+    font-size: 12px;
+  }
+
+  .locationButton {
+    max-width: 100%;
+    padding: 6px 4px;
+    font-size: 12px;
+  }
+
+  .homeIcon {
+    font-size: 16px;
+  }
+
+  .locationButton strong {
+    font-size: 12px;
+  }
+
+  .savedLocationText {
+    max-width: 200px;
+    font-size: 12px;
+  }
+
+  .bottom {
+    margin-top: 10px;
+    gap: 10px;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search {
+    width: 100%;
+    flex: none;
+    height: 42px;
+    padding: 0 12px;
+    border-radius: 8px;
+    gap: 8px;
+  }
+
+  .searchButton svg {
+    font-size: 18px;
+  }
+
+  .search input {
+    font-size: 13px;
+    width: 100%;
+  }
+
+  .menu {
+    display: none;
+  }
+
+  .mobileBackdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 998;
+    animation: fadeIn 0.2s ease;
+  }
+
+  .mobileDrawer {
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 300px;
+    max-width: 85vw;
+    background: #fff;
+    z-index: 999;
+    box-shadow: -4px 0 20px rgba(0, 0, 0, 0.15);
+    animation: slideIn 0.25s ease;
+  }
+
+  .mobileDrawerHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px;
+    border-bottom: 1px solid #f0f0f0;
+    background: #fff;
+    color: #212121;
+  }
+
+  .drawerUserInfo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+  }
+
+  .drawerAvatar {
+    font-size: 34px;
+    flex-shrink: 0;
+    color: #2874f0;
+  }
+
+  .drawerUserInfo div {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    min-width: 0;
+  }
+
+  .drawerUserInfo strong {
+    font-size: 14px;
+    color: #212121;
+    overflow-wrap: anywhere;
+  }
+
+  .drawerUserInfo span {
+    font-size: 12px;
+    color: #878787;
+    overflow-wrap: anywhere;
+  }
+
+  .drawerCloseBtn {
+    background: transparent;
+    border: none;
+    color: #555;
+    font-size: 20px;
+    cursor: pointer;
+    padding: 4px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    transition: background 0.2s;
+  }
+
+  .drawerCloseBtn:hover {
+    background: #f5f5f5;
+  }
+
+  .drawerBody {
+    flex: 1;
+    overflow-y: auto;
+    padding: 8px 0;
+    background: #fff;
+  }
+
+  .drawerItem {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 13px 20px;
+    border: none;
+    background: transparent;
+    color: #212121;
+    font-size: 14px;
+    font-family: inherit;
+    text-align: left;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+
+  .drawerItem svg {
+    font-size: 17px;
+    color: #555;
+    flex-shrink: 0;
+  }
+
+  .drawerItem:hover,
+  .drawerItem:active {
+    background: #f5f5f5;
+  }
+
+  .drawerLogout {
+    color: #e53935;
+    border-top: 1px solid #f0f0f0;
+    margin-top: 6px;
+  }
+
+  .drawerLogout svg {
+    color: #e53935;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    padding: 8px;
+  }
+
+  .search {
+    height: 40px;
+    padding: 0 10px;
+    gap: 6px;
+  }
+
+  .searchButton svg {
+    font-size: 17px;
+  }
+
+  .search input {
+    font-size: 12.5px;
+  }
+
+  .savedLocationText {
+    max-width: 145px;
+  }
+
+  .mobileDrawer {
+    width: 280px;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
